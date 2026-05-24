@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pokédex Regional</title>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="Pokemons.css">
+</head>
+<body>
+
+<div class="particles-container" id="particles"></div>
+
+<header class="header">
+  <h1>Pokedex Regional</h1>
+  <p>Explore os pokemons mais icônicos de cada região</p>
+</header>
+
+<nav class="regions-bar" id="regionsBar" aria-label="Navegação de regiões"></nav>
+
+<main class="main-container">
+  <div class="region-title-display" id="regionTitle"></div>
+  
+  <div class="pokedex-layout">
+    <section class="blue-panel" id="bluePanel" aria-label="Imagem do Pokemon">
+      <span class="pokemon-id" id="pokemonId"></span>
+      <div class="pokemon-image-wrapper">
+        <div class="pokemon-image-bg"></div>
+        <img class="pokemon-image" id="pokemonImage" src="" alt="Pokemon" />
+      </div>
+      <div class="pokemon-counter" id="pokemonCounter"></div>
+    </section>
+
+    <section class="red-panel" id="redPanel" aria-label="Informações do Pokemon">
+      <h2 class="pokemon-name" id="pokemonName"></h2>
+      <div class="pokemon-types" id="pokemonTypes"></div>
+      <p class="pokemon-description" id="pokemonDesc"></p>
+      <div class="weaknesses-label">Fraquezas</div>
+      <div class="pokemon-weaknesses" id="pokemonWeaknesses"></div>
+    </section>
+
+    <div class="green-circle-btn">
+      <div class="nav-buttons">
+        <button class="circle-btn-prev" id="prevBtn" aria-label="Pokemon anterior">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="circle-btn" id="nextBtn" aria-label="Proximo pokemon">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="poke-dots" id="pokeDots"></div>
+</main>
+    <script src="Pokemons.js"></script>
+</body>
+</html>
